@@ -51,6 +51,7 @@ Odabirom promjene dugovanja koja je nastala odgodom plaćanja s desne strane pri
 Aplikacija razlikuje tri vrste korisnika: direktor, skladištar, blagajnik. Direktor ima pristup svim djelovima aplikacije. Skladištar ima pristup tabovima: Skladište, Kupci, Kreiranje računa ali nema mogućnost otvaranja izvještaja o kupcu na tabu Kupci. Blagajnik ima pristup samo tabu Naplata računa.
 
 ### Pomoć pri korištenju aplikacije
+![](https://github.com/Viktor931/EasyStorage/blob/master/help.png)
 Ukoliko korisnik nije siguran kako koristiti aplikaciju pomoć može potražiti pritiskom na tipku f1
  
 Ukoliko objašnjenja koja su dostupna pritiskom na tipku f1 nisu dovoljno jasna, korisnik može kontaktirati kreatora aplikacije na mailu: vmalab@foi.hr.
